@@ -51,6 +51,17 @@ command echo ""
 command echo "Checking crate updates"
 command cargo update
 
+command echo ""
+command echo "Updating MODULE.bazel.lock"
+
+# The crate extension in MODULE.bazel reads Cargo.lock, so this runs after `cargo update`. It also
+# records versions edited by hand in MODULE.bazel; it does not change the versions there.
+if command -v bazel >/dev/null 2>&1; then
+    command bazel mod deps --lockfile_mode=update >/dev/null
+else
+    command echo "bazel not found; skipping the MODULE.bazel.lock update."
+fi
+
 # ---------------------------------------------------------------------------------------------
 # pnpm projects: websites and videos
 # ---------------------------------------------------------------------------------------------
