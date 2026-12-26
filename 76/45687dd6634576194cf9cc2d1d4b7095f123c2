@@ -1,0 +1,27 @@
+Cargo.lock
+  s_98a5bd66dd13a5::t_665b84a6639cac 65-70,257,259,1635,1637,1640,1732,1734
+MODULE.bazel
+  s_98a5bd66dd13a5::t_dc4a2f09cb7d7c 11
+MODULE.bazel.lock
+  s_98a5bd66dd13a5::t_361d3a6b9c399e 25-26,52,103-104,166-167,282,668-741,765,793,982,1004,1329-1339
+video/cfd/pnpm-lock.yaml
+  s_98a5bd66dd13a5::t_23f9db4634c685 1216-1217,2914,2997
+video/drone_failsafe/pnpm-lock.yaml
+  s_98a5bd66dd13a5::t_f2f5130e7720f7 998-999,2442,2506
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7645687dd6634576194cf9cc2d1d4b7095f123c2",
+  "prompts": {},
+  "sessions": {
+    "s_98a5bd66dd13a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "26efa123-c1f9-449a-a093-78e193fbf2bf",
+        "model": "unknown"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
